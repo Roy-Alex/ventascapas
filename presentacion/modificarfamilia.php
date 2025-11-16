@@ -13,9 +13,9 @@
         <form action="" method="post">
             <input type="hidden" name="idfam" value="<?=$_GET['idfam']?>">
             <h3>Nombre: </h3>
-            <input type="text" name="txtNom" placeHolder="Antualice Nombre">
+            <input type="text" name="txtNom" placeHolder="Modifique Nombre">
             <h3>Descripción:</h3>
-            <input type="text" name="txtDes" placeHolder="Antualice Descripción">
+            <input type="text" name="txtDes" placeHolder="Modifique Descripción">
             <br>
             <br>
             <input type="submit" value="Modificar">

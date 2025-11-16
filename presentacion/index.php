@@ -12,6 +12,8 @@
         <hr>
         <h3><a href="cargarfamilias.php">IR FAMILIA</a></h3>
         <hr>
+        <h3><a href="cargarcategorias.php">IR CATEGORIA</a></h3>
+        <hr>
         <h3><a href="cargarclientes.php">IR CLIENTE</a></h3>
     </div>
 </body>

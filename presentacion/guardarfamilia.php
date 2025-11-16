@@ -16,7 +16,6 @@
             <h3>Descripción:</h3>
             <input type="text" name="txtDes" placeHolder="Ingrese Descripción">
             <br>
-            <br>
             <input type="submit" value="Guardar">
         </form>
     </div>
