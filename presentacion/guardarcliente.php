@@ -18,7 +18,6 @@
             <h3>DNI:</h3>
             <input type="text" name="txtDni" placeHolder="Ingrese DNI">
             <br>
-            <br>
             <input type="submit" value="Guardar">
         </form>
     </div>

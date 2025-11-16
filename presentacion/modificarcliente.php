@@ -13,11 +13,11 @@
         <form action="" method="post">
             <input type="hidden" name="idcli" value="<?=$_GET['idcli']?>">
             <h3>Nombres:</h3>
-            <input type="text" name="txtNom" placeHolder="Ingrese Nombres">
+            <input type="text" name="txtNom" placeHolder="Modifique Nombres">
             <h3>Apellidos:</h3>
-            <input type="text" name="txtApe" placeHolder="Ingrese Apellidos">
+            <input type="text" name="txtApe" placeHolder="Modifique Apellidos">
             <h3>DNI:</h3>
-            <input type="text" name="txtDni" placeHolder="Ingrese DNI">
+            <input type="text" name="txtDni" placeHolder="Modifique DNI">
             <br>
             <br>
             <input type="submit" value="Modificar">
